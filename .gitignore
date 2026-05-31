@@ -1,0 +1,23 @@
+# Local build output
+build/
+cmake-build-*/
+
+# Qt Creator per-machine settings
+.qtcreator/
+CMakeLists.txt.user*
+
+# Common CMake output if an in-source build is created accidentally
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_*
+
+# Local music files are imported at runtime and should not be uploaded
+Music/*
+!Music/.gitkeep
+
+# Local agent workspace metadata
+.agents/
+.codex/
